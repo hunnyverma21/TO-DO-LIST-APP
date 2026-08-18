@@ -1,0 +1,42 @@
+body {
+  background: #121212;
+  color: white;
+  font-family: "Segoe UI", sans-serif;
+  text-align: center;
+  padding: 40px;
+  height: 740px;
+}
+
+.aboutme {
+  max-width: 500px;
+  margin: auto;
+  background: #1e1e1e;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+}
+#taskinput{
+    height: 32px;
+    width: 300px;
+    border-radius: 12px;
+    background-color: white;
+}
+#button{
+    height: 32px;
+    width: 100px;
+    border-radius: 12px;
+    background-color: rgb(18, 90, 163);
+    color: rgb(255, 255, 255);
+    border: 1px solid white;
+}
+#taskinput:hover{
+    background-color: white;
+}
+.delete{
+     height: 32px;
+    width: 100px;
+    border-radius: 12px;
+    background-color: rgb(18, 90, 163);
+    color: rgb(255, 255, 255);
+    border: 1px solid white;
+}
